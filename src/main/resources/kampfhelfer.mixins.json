@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.kampfhelfer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LocalPlayerMixin", "GameModeMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

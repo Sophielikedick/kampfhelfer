@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "kampfhelfer",
+  "version": "1.0.0",
+  "name": "Kampfhelfer",
+  "description": "Drop-Schutz und /invsee-Taste",
+  "environment": "client",
+  "entrypoints": { "client": ["de.kampfhelfer.Kampfhelfer"] },
+  "mixins": ["kampfhelfer.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+}
